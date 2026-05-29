@@ -1,0 +1,98 @@
+﻿/* Global Background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Center container */
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.auth-card {
+    width: 380px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+    /* Title */
+    .auth-card h2 {
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+/* Inputs */
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+    .form-control:focus {
+        border-color: #4facfe;
+        outline: none;
+    }
+
+/* Button */
+.btn-primary {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+    .btn-primary:hover {
+        background: #00c6fb;
+    }
+
+/* Switch link */
+.switch-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+    .switch-link a {
+        color: #4facfe;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+/* Error box */
+.alert-danger {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}

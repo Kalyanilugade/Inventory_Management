@@ -1,0 +1,3 @@
+".vs/" | Out-File -FilePath .gitignore -Encoding utf8
+"node_modules/" | Out-File -FilePath .gitignore -Append -Encoding utf8
+"dist/" | Out-File -FilePath .gitignore -Append -Encoding utf8

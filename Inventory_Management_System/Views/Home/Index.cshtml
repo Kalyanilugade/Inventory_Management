@@ -1,0 +1,14 @@
+﻿<!-- Views/Home/Index.cshtml -->
+
+<h2>Dashboard</h2>
+
+@if (TempData["LoginSuccess"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["LoginSuccess"]
+    </div>
+}
+
+<h3>Welcome to Inventory Management System</h3>
+
+<a href="/Account/Logout">Logout</a>
