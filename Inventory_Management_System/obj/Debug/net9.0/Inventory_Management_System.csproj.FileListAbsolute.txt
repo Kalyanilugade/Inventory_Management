@@ -133,7 +133,6 @@ C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Manageme
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\scopedcss\bundle\Inventory_Management_System.styles.css
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\scopedcss\projectbundle\Inventory_Management_System.bundle.scp.css
-C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\compressed\fclwkq6x6x-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\compressed\m99v34h3he-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\compressed\7xs2kgxx5x-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\compressed\aw3qywxrb5-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -209,3 +208,5 @@ C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Manageme
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\Inventory_Management_System.pdb
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\Inventory_Management_System.genruntimeconfig.cache
 C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\ref\Inventory_Management_System.dll
+C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\Inventory_Management_System.sourcelink.json
+C:\Users\lugad\OneDrive\Documents\MY_WORK\Angular\Angular\MVC\Inventory_Management_System\Inventory_Management_System\obj\Debug\net9.0\compressed\fclwkq6x6x-{0}-ac5sr9xnu5-ac5sr9xnu5.gz

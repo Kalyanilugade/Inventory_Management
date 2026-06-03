@@ -12,5 +12,6 @@ namespace Inventory_Management_System.Data
         }
 
         public DbSet<User> Users { get; set; }
+        public DbSet<Product> Products { get; set; }
     }
 }

@@ -1,14 +1,169 @@
-﻿<!-- Views/Home/Index.cshtml -->
+﻿@model List<Inventory_Management_System.Models.Product>
 
-<h2>Dashboard</h2>
+@using System.Text.Json
 
-@if (TempData["LoginSuccess"] != null)
-{
-    <div class="alert alert-success">
-        @TempData["LoginSuccess"]
-    </div>
+<link rel="stylesheet" href="~/css/site.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+@{
+    var productNames = Model.Select(x => x.Name).ToList();
+    var stockData = Model.Select(x => x.StockQuantity).ToList();
+
+    var categoryData = Model
+        .GroupBy(x => x.Category)
+        .Select(g => new
+        {
+            Category = g.Key,
+            Count = g.Count()
+        })
+        .ToList();
+
+    var categories = categoryData.Select(x => x.Category).ToList();
+    var categoryCounts = categoryData.Select(x => x.Count).ToList();
 }
 
-<h3>Welcome to Inventory Management System</h3>
+<div class="dashboard-layout">
 
-<a href="/Account/Logout">Logout</a>
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="sidebar-header">
+            <h3>📦 Inventory</h3>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="/Home/Index">
+                    🏠 Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="/Product/Index">
+                    📦 Products
+                </a>
+            </li>
+
+            <li>
+                <a href="/Product/Create">
+                    ➕ Add Product
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    📥 Stock In
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    📤 Sales
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    📊 Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    👤 Users
+                </a>
+            </li>
+
+            <li>
+                <a href="/Account/Logout">
+                    🚪 Logout
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main -->
+    <div class="main-content">
+
+        <h1>Inventory Dashboard</h1>
+
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Products</h3>
+                <h2>@ViewBag.TotalProducts</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Stock</h3>
+                <h2>@ViewBag.TotalStock</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Categories</h3>
+                <h2>@categories.Count</h2>
+            </div>
+
+        </div>
+
+        <div class="chart-container">
+
+            <div class="chart-card">
+                <h3>Stock Quantity By Product</h3>
+                <canvas id="stockChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Category Distribution</h3>
+                <canvas id="categoryChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+    const productLabels =
+    @Html.Raw(JsonSerializer.Serialize(productNames));
+
+    const stockValues =
+    @Html.Raw(JsonSerializer.Serialize(stockData));
+
+    const categoryLabels =
+    @Html.Raw(JsonSerializer.Serialize(categories));
+
+    const categoryValues =
+    @Html.Raw(JsonSerializer.Serialize(categoryCounts));
+
+    new Chart(
+    document.getElementById('stockChart'),
+    {
+    type: 'bar',
+    data: {
+    labels: productLabels,
+    datasets: [{
+    label: 'Stock',
+    data: stockValues
+    }]
+    }
+    });
+
+    new Chart(
+    document.getElementById('categoryChart'),
+    {
+    type: 'pie',
+    data: {
+    labels: categoryLabels,
+    datasets: [{
+    data: categoryValues
+    }]
+    }
+    });
+
+</script>
